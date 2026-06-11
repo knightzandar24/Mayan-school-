@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayan Religion Learning Site</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #14532d, #052e16);
+      color: #fefce8;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #78350f, #14532d);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+    nav {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fef3c7;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 1px;
+      position: relative;
+      padding: 8px 12px;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #fbbf24;
+      left: 0;
+      bottom: -6px;
+      transition: width 0.3s;
+    }
+    nav a:hover { color: #fbbf24; }
+    nav a:hover::after { width: 100%; }
+    main { padding: 50px 20px; max-width: 1100px; margin: auto; }
+    .card {
+      background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05));
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 32px;
+      margin-bottom: 32px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      animation: fadeUp 0.6s ease;
+    }
+    h2 { font-family: 'Cinzel', serif; letter-spacing: 1px; margin-top: 0; }
+    ul { line-height: 1.8; }
+    .hidden { display: none; }
+    img.single-photo { width: 100%; border-radius: 20px; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    a.video-link { color: #fbbf24; text-decoration: underline; font-weight: bold; cursor: pointer; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🗿 Mayan Religion</h1>
+    <p>Explore the sacred beliefs, gods, and myths of the ancient Maya</p>
+    <nav>
+      <a onclick="showSection('overview')">Overview</a>
+      <a onclick="showSection('video')">Video</a>
+      <a onclick="showSection('gods')">Gods</a>
+      <a onclick="showSection('beliefs')">Beliefs</a>
+      <a onclick="showSection('rituals')">Rituals</a>
+      <a onclick="showSection('calendar')">Calendar</a>
+      <a onclick="showSection('afterlife')">Afterlife</a>
+      <a onclick="showSection('myths')">Myths</a>
+      <a onclick="showSection('architecture')">Temples</a>
+      <a onclick="showSection('map')">Map</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="overview" class="card">
+      <h2>Overview</h2>
+      <img class="single-photo" src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Temple_of_the_Great_Palace%2C_Copan.jpg" alt="Mayan Civilization">
+      <p>The Mayan religion deeply influenced society, including kingship, agriculture, architecture, astronomy, and daily life. Their worldview divided the universe into Heavens, Earth, and Xibalba, the underworld.</p>
+      <p>Time was cyclical and sacred. The Tzolk'in (260 days) and Haab' (365 days) calendars regulated ceremonies, agricultural cycles, and ritual sacrifices to keep cosmic balance.</p>
+    </div>
+
+    <div id="video" class="card hidden">
+      <h2>Mayan Religion Video</h2>
+      <p><a class="video-link" href="https://drive.google.com/file/d/1nsUaZEKIGxAacJDbRyt5JSAB0PYVCDFf/view?usp=sharing" target="_blank">Click here to view the video</a></p>
+    </div>
+
+    <div id="gods" class="card hidden">
+      <h2>Mayan Gods</h2>
+      <ul>
+        <li>Kinich Ahau – Sun god, light and kingship</li>
+        <li>Itzamna – Creator god, sky, wisdom, writing</li>
+        <li>Chaac – Rain, storms, agriculture</li>
+        <li>Kukulkan – Feathered serpent, wind, knowledge</li>
+        <li>Ix Chel – Moon, fertility, medicine</li>
+        <li>Ah Puch – Death, underworld</li>
+        <li>Hun Hunahpu – Maize god, sustenance</li>
+        <li>Ek Chuah – God of trade and cacao</li>
+      </ul>
+    </div>
+
+    <div id="beliefs" class="card hidden"><h2>Beliefs</h2><p>The Maya believed in a complex universe with multiple levels of heaven, earth, and the underworld. Gods influenced natural events, fertility, and the fate of humans. Balance and ritual were essential for cosmic harmony.</p></div>
+    <div id="rituals" class="card hidden"><h2>Rituals</h2><p>Mayan rituals included offerings, dance, and bloodletting to honor gods. Human sacrifice was rare and usually performed on nobles or captives during major ceremonies. Rituals aligned with the calendar and astronomical events.</p></div>
+    <div id="calendar" class="card hidden"><h2>Calendar</h2><p>The Maya used the Tzolk'in (260-day) and Haab' (365-day) calendars. They also had the Long Count for historical records. These calendars were vital for planning religious ceremonies and agricultural activities.</p></div>
+    <div id="afterlife" class="card hidden"><h2>Afterlife</h2><p>The Maya believed in an afterlife called Xibalba. Souls underwent trials, and the fate of the deceased depended on their deeds and social status. Ancestors were revered, and tombs often contained offerings.</p></div>
+    <div id="myths" class="card hidden"><h2>Myths</h2><p>Stories of the Hero Twins, maize gods, and creation myths explained natural phenomena and taught moral lessons. These myths were recorded in codices and oral traditions, influencing culture and art.</p></div>
+    <div id="architecture" class="card hidden"><h2>Temples & Architecture</h2><p>Temples, pyramids, and observatories reflected religious beliefs and astronomy. Structures were aligned with celestial events to enhance rituals and honor the gods.</p></div>
+    <div id="map" class="card hidden"><h2>Mayan Map</h2><img class="single-photo" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Maya_civilization_map.png" alt="Mayan Civilization Map"><p>The Maya civilization was centered in present-day southern Mexico, Guatemala, Belize, Honduras, and El Salvador. Major cities included Tikal, Palenque, and Copán.</p></div>
+
+  </main>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('main > div.card').forEach(section => section.classList.add('hidden'));
+      const target = document.getElementById(id);
+      if(target) target.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
